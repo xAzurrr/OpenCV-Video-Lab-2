@@ -1,0 +1,29 @@
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.csproj.AssemblyReference.cache
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab_MarkupCompile.cache
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab_MarkupCompile.lref
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\OpenCV Video Lab.exe
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\OpenCV Video Lab.deps.json
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\OpenCV Video Lab.runtimeconfig.json
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\OpenCV Video Lab.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\OpenCV Video Lab.pdb
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\OpenCvSharp.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\runtimes\win-x64\native\OpenCvSharpExtern.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\runtimes\win-x64\native\opencv_videoio_ffmpeg4110_64.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\runtimes\win-x86\native\OpenCvSharpExtern.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\runtimes\win-x86\native\opencv_videoio_ffmpeg4110.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.g.resources
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.AssemblyInfoInputs.cache
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.AssemblyInfo.cs
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.csproj.CoreCompileInputs.cache
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV V.A9FA8E3F.Up2Date
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\refint\OpenCV Video Lab.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.pdb
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\OpenCV Video Lab.genruntimeconfig.cache
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\obj\Debug\net8.0-windows\ref\OpenCV Video Lab.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\OpenCvSharp.WpfExtensions.dll
+C:\Users\Samuel Is King\Desktop\universität\C#\WPF\OpenCV Video Lab\OpenCV Video Lab\bin\Debug\net8.0-windows\System.Drawing.Common.dll
